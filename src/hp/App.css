@@ -1,0 +1,58 @@
+.canva {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.card {
+  width: 18rem;
+  height: 28rem;
+  display: flex;
+  flex-direction: column;
+  background-color: #f4e5c3;
+  border: 4px solid #d4af37;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(235, 235, 101, 0.559);/*color de fodo
+  cuando se pasa el cosito*/
+  overflow: hidden;/*es como para no mostar lo q se sale*/
+  position: relative;
+  transition: transform 0.3s ease; /*cuando se pasa el cursorr se 
+  hace con estilo lindo no grotesco*/
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.card:hover /*cuando esta sobre se usa animacion*/{
+  transform: scale(1.05) rotate(2deg);/*rota 2 grados a direccion de 
+  horaro o sea relij*/}
+
+.card-top {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  border-bottom: 2px solid #d4af37;
+}
+
+.imagen {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /*no corta img*/
+  display: block;
+}
+
+.card-bottom {
+  background-color: #f9f0d2;
+  border-top: 2px solid #d4af37;
+  padding: 8px;
+  text-align: center;
+  font-size: 1rem;
+  color: #5c3d00;
+}
+
+.name {
+  font-size: 15pt;
+  font-weight: bold;
+  color: #3b2000;
+}
